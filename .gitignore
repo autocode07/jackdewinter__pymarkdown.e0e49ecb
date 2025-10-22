@@ -1,0 +1,12 @@
+.coverage
+__pycache__/
+report.xml
+coverage.xml
+report/
+.vscode/
+build/
+.idea/
+PyMarkdown.egg-info/
+dist/
+pymarkdownlnt.egg-info/
+p0.prof

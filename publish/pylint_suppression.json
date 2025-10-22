@@ -1,0 +1,141 @@
+{
+    "disables-by-file": {
+        "pymarkdown/__init__.py": {},
+        "pymarkdown/__main__.py": {},
+        "pymarkdown/bad_plugin_error.py": {
+            "too-many-arguments": 1
+        },
+        "pymarkdown/bad_tokenization_error.py": {},
+        "pymarkdown/block_quote_data.py": {},
+        "pymarkdown/block_quote_processor.py": {
+            "too-many-arguments": 12,
+            "too-many-locals": 2
+        },
+        "pymarkdown/coalesce_processor.py": {
+            "too-few-public-methods": 1
+        },
+        "pymarkdown/constants.py": {
+            "no-self-argument": 1
+        },
+        "pymarkdown/container_block_processor.py": {
+            "too-many-arguments": 26,
+            "too-many-locals": 15,
+            "chained-comparison": 1
+        },
+        "pymarkdown/container_indices.py": {},
+        "pymarkdown/container_markdown_token.py": {
+            "too-many-arguments": 2
+        },
+        "pymarkdown/emphasis_helper.py": {
+            "too-few-public-methods": 1,
+            "too-many-arguments": 1
+        },
+        "pymarkdown/extension_impl.py": {
+            "too-many-instance-attributes": 1,
+            "too-many-arguments": 1
+        },
+        "pymarkdown/extension_manager.py": {},
+        "pymarkdown/found_plugin.py": {
+            "too-many-instance-attributes": 1,
+            "too-many-arguments": 1
+        },
+        "pymarkdown/html_helper.py": {},
+        "pymarkdown/inline_helper.py": {
+            "too-many-arguments": 3,
+            "too-many-locals": 1
+        },
+        "pymarkdown/inline_markdown_token.py": {
+            "too-many-arguments": 7,
+            "too-many-instance-attributes": 1,
+            "too-many-locals": 2
+        },
+        "pymarkdown/inline_processor.py": {
+            "too-many-arguments": 16,
+            "too-many-locals": 6
+        },
+        "pymarkdown/inline_request.py": {
+            "too-many-instance-attributes": 1,
+            "too-many-arguments": 1
+        },
+        "pymarkdown/inline_response.py": {
+            "too-many-instance-attributes": 1
+        },
+        "pymarkdown/leaf_block_processor.py": {
+            "too-many-arguments": 5
+        },
+        "pymarkdown/leaf_markdown_token.py": {
+            "too-many-arguments": 4,
+            "too-many-instance-attributes": 1
+        },
+        "pymarkdown/link_helper.py": {
+            "too-many-arguments": 6,
+            "too-many-locals": 5
+        },
+        "pymarkdown/link_reference_definition_helper.py": {
+            "too-many-locals": 3,
+            "too-many-arguments": 6
+        },
+        "pymarkdown/list_block_processor.py": {
+            "too-many-arguments": 15,
+            "too-many-locals": 4
+        },
+        "pymarkdown/main.py": {
+            "broad-except": 2
+        },
+        "pymarkdown/markdown_token.py": {
+            "too-many-public-methods": 1,
+            "too-many-instance-attributes": 1,
+            "too-many-arguments": 2
+        },
+        "pymarkdown/parser_helper.py": {
+            "too-many-public-methods": 1,
+            "too-many-arguments": 1
+        },
+        "pymarkdown/parser_logger.py": {},
+        "pymarkdown/parser_state.py": {
+            "too-many-instance-attributes": 1
+        },
+        "pymarkdown/plugin_details.py": {
+            "too-many-instance-attributes": 1,
+            "too-many-arguments": 1
+        },
+        "pymarkdown/plugin_manager.py": {
+            "too-many-instance-attributes": 1,
+            "too-many-arguments": 3
+        },
+        "pymarkdown/plugin_scan_context.py": {
+            "too-many-arguments": 1
+        },
+        "pymarkdown/position_marker.py": {},
+        "pymarkdown/requeue_line_info.py": {},
+        "pymarkdown/rule_plugin.py": {
+            "too-many-arguments": 1
+        },
+        "pymarkdown/source_providers.py": {},
+        "pymarkdown/stack_token.py": {
+            "too-many-arguments": 3,
+            "too-many-instance-attributes": 1
+        },
+        "pymarkdown/tokenized_markdown.py": {
+            "too-many-arguments": 4
+        },
+        "pymarkdown/transform_to_gfm.py": {
+            "too-many-instance-attributes": 1,
+            "too-many-arguments": 1
+        },
+        "pymarkdown/transform_to_gfm_list_looseness.py": {
+            "too-many-arguments": 1
+        },
+        "pymarkdown/version.py": {}
+    },
+    "disables-by-name": {
+        "too-many-arguments": 125,
+        "too-many-locals": 38,
+        "too-few-public-methods": 2,
+        "no-self-argument": 1,
+        "chained-comparison": 1,
+        "too-many-instance-attributes": 12,
+        "broad-except": 2,
+        "too-many-public-methods": 2
+    }
+}
