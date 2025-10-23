@@ -73,33 +73,12 @@ class CoalesceProcessor:
 
     @staticmethod
     def __coalesce_with_previous(first_pass_results, coalesced_list, coalesce_index):
-
-        POGGER.debug(">>coalesce_text_blocks>>>>$<<", coalesced_list[-1])
-        if first_pass_results[coalesce_index].is_text or (
-            first_pass_results[coalesce_index].is_blank_line
-            and coalesced_list[-2].is_code_block
-        ):
-
-            POGGER.debug("text-text>>$<<", coalesced_list[-2])
-            if coalesced_list[-2].is_indented_code_block:
-                remove_leading_spaces = len(coalesced_list[-2].extracted_whitespace)
-            elif (
-                coalesced_list[-2].is_paragraph or coalesced_list[-2].is_setext_heading
-            ):
-                remove_leading_spaces = -1
-            else:
-                remove_leading_spaces = 0
-
-            POGGER.debug("remove_leading_spaces>>$", remove_leading_spaces)
-            POGGER.debug("combine1>>$", coalesced_list[-1])
-            POGGER.debug("combine2>>$", first_pass_results[coalesce_index])
-            indented_whitespace = coalesced_list[-1].combine(
-                first_pass_results[coalesce_index], remove_leading_spaces
-            )
-            POGGER.debug("combined>>$", coalesced_list[-1])
-            POGGER.debug("indented_whitespace>>$<<", indented_whitespace)
-            if coalesced_list[-2].is_indented_code_block:
-                coalesced_list[-2].add_indented_whitespace(indented_whitespace)
+        """TODO: Implement this function"""
+        current_token = first_pass_results[coalesce_index]
+        if current_token.is_text:
+            # Coalesce the current text token with the previous text token
+            previous_token = coalesced_list[-1]
+            previous_token.token_text += current_token.token_text
             return True
         return False
 
